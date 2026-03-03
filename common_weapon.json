@@ -1,0 +1,29 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value":"simo:glock_17"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value":"simo:glock_18"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value":"simo:m9"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value":"simo:m1991a1"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value":"simo:tt1_viper"
+        }
+          ]
+        }
+      ]
+    }

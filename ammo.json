@@ -1,0 +1,33 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "weight": 10,
+          "children": [
+            { "type": "minecraft:item", "name": "minecraft:iron_ingot"},
+            { "type": "minecraft:item", "name": "minecraft:coal"}
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 5,
+          "children": [
+            { "type": "minecraft:item", "name": "minecraft:gold_ingot"},
+            { "type": "minecraft:item", "name": "minecraft:lapis_lazuli"}
+          ]
+        },
+        {
+          "type": "minecraft:group",
+          "weight": 1,
+          "children": [
+            { "type": "minecraft:item", "name": "minecraft:diamond" },
+            { "type": "minecraft:item", "name": "minecraft:obsidian"}
+          ]
+        }
+      ]
+    }
+  ]
+}

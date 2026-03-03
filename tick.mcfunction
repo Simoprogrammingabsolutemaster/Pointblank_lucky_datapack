@@ -1,0 +1,1 @@
+#tellraw @a[tag=spam_me] {"text": "hi cutie!"}

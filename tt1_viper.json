@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:gltt1_viperock17"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pointblank:ammo45acp",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
